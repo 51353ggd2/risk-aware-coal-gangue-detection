@@ -1,0 +1,9 @@
+gate_cond_dense,gate_cond_low_score,gate_cond_overlap,sample_count,class_error_count,selected_count
+0,0,0,675,41,0
+0,0,1,28,13,0
+0,1,0,42,6,0
+0,1,1,39,26,39
+1,0,0,1204,76,0
+1,0,1,72,35,72
+1,1,0,68,9,68
+1,1,1,83,57,83

@@ -1,0 +1,30 @@
+__include__: [
+  "../dataset/custom_detection.yml",
+  "../runtime.yml",
+  "../include/dataloader.yml",
+  "../include/optimizer.yml",
+  "../include/dfine_hgnetv2.yml"
+]
+
+output_dir: ./outputs/dfine_l_coal_gangue
+
+DFINE:
+  backbone: HGNetv2
+  variant: L
+
+epoches: 50
+train_dataloader:
+  total_batch_size: 8
+  dataset:
+    img_folder: /path/to/coco_dataset/images/train
+    ann_file: /path/to/coco_dataset/annotations/instances_train.json
+
+val_dataloader:
+  dataset:
+    img_folder: /path/to/coco_dataset/images/valid
+    ann_file: /path/to/coco_dataset/annotations/instances_valid.json
+
+num_classes: 2
+print_freq: 100
+use_amp: true
+seed: 0

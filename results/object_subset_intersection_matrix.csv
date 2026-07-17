@@ -1,0 +1,4 @@
+subset,small_object,overlap_object,low_contrast_object
+small_object,6025.0,1116.0,1190.0
+overlap_object,1116.0,6556.0,1962.0
+low_contrast_object,1190.0,1962.0,6416.0

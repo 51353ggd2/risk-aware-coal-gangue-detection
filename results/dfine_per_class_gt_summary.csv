@@ -1,0 +1,3 @@
+class_id,class_name,gt_objects,correct,class_error,localization_error,missed
+0,coal,1371,1025,123,25,198
+1,gangue,1142,923,140,11,68

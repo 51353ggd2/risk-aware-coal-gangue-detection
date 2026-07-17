@@ -1,0 +1,7 @@
+split,padding_ratio,padding_tag,num_crops,num_correct_crops,num_class_error_crops,num_localization_error_crops,num_duplicate_crops
+test,0.0,pad_00,3175,1948,263,36,220
+test,0.1,pad_10,3175,1948,263,36,220
+test,0.2,pad_20,3175,1948,263,36,220
+test,0.3,pad_30,3175,1948,263,36,220
+test,0.4,pad_40,3175,1948,263,36,220
+test,0.5,pad_50,3175,1948,263,36,220

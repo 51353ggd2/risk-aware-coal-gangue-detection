@@ -1,0 +1,17 @@
+{
+  "threshold_source": "training split only",
+  "small_object_area_ratio_lt": 0.01,
+  "small_object_equivalent_square_side_px_at_640": 64.0,
+  "coco_small_area_px_lt": 1024,
+  "dense_scene_training_quantile": 0.75,
+  "dense_scene_object_count_ge": 10,
+  "overlap_max_iou_ge": 0.1,
+  "overlap_max_intersection_over_minimum_area_ge": 0.3,
+  "severe_overlap_iou_ge": 0.2,
+  "severe_overlap_iom_ge": 0.5,
+  "contrast_context_expansion_ratio": 0.2,
+  "low_contrast_training_quantile": 0.25,
+  "low_contrast_bhattacharyya_distance_le": 0.18457119583872705,
+  "extreme_tiny_minimum_side_px_lt": 4,
+  "low_confidence_subset": "deferred until detector predictions are available"
+}

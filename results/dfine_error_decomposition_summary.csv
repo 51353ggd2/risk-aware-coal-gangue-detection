@@ -1,0 +1,2 @@
+score_threshold,iou_threshold,offset_iou_lower_bound,images,gt_objects,predictions,correct,class_error,coal_to_gangue,gangue_to_coal,localization_error,missed,duplicate,false_positive,derived_tp,derived_fp,derived_fn,derived_precision,derived_recall,derived_f1,theoretical_repairable_errors,repairable_share_of_gt_errors,theoretical_correct_after_perfect_reclassification
+0.5,0.5,0.1,327,2513,3175,1948,263,123,140,36,266,220,708,1948,1227,565,0.6135433070866142,0.7751691205730203,0.6849507735583685,263,0.4654867256637168,2211

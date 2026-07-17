@@ -1,0 +1,12 @@
+{
+  "gate_id": "G008812",
+  "gate_type": "triple_2of3",
+  "rule_text": "AT_LEAST_2_OF_3: (pred_count >= 10); (det_score <= 0.5476); (max_pred_iou >= 0.30)",
+  "pred_count_threshold": 10,
+  "det_score_threshold": 0.5476,
+  "max_pred_iou_threshold": 0.3,
+  "padding_tag": "pad_20",
+  "padding_ratio": 0.2,
+  "reid_conf_threshold": 0.5,
+  "reid_margin_threshold": 0.2
+}

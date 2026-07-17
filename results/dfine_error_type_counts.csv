@@ -1,0 +1,7 @@
+error_type,count,definition,repairable_by_class_reclassifier
+correct,1948,IoU >= match threshold and predicted class is correct,0
+class_error,263,IoU >= match threshold but predicted class is wrong,1
+missed,266,Ground-truth object has no matched prediction,0
+false_positive,708,Unmatched prediction has no meaningful overlap with a GT object,0
+duplicate,220,Extra prediction overlaps an already matched GT at IoU >= match threshold,0
+localization_error,36,"Prediction and GT overlap, but IoU is below match threshold",0
